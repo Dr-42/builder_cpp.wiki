@@ -65,7 +65,7 @@ Usage: builder_cpp [OPTIONS] [COMMAND]
 | -V | --version                   |Print version |
 
 ### Config
-Usage: builder_cpp config <PARAMETER> <VALUE>
+Usage: builder_cpp config \<PARAMETER\> \<VALUE\>
 
 This set the default compiler, language and license for the init command
 
