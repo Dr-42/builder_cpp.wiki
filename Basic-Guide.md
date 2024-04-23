@@ -68,17 +68,8 @@ Usage: builder_cpp [OPTIONS] [COMMAND]
 ---
 Usage: builder_cpp config <PARAMETER> <VALUE>
 
-Arguments:
-  <PARAMETER>  Parameter to set
-                   Currently supported parameters:
-                   - `default_compiler`: Sets the default compiler to use
-                   - `default_language`: Sets the default language to use
-                   - `license`: Sets the license to use. Give the path to the license file
-  <VALUE>      Value to set the parameter to
-                   Currently supported values:
-                   - `compiler`: `gcc`, `clang` Uses g++ or clang++ respectively
-                   - `language`: `c`, `cpp`
-                   - `license`: `path/to/license/file`
-
-Options:
-  -h, --help  Print help
+| Parameter        | Value | Description | Valid entries |
+|:-:|-|-|-|
+| default_compiler | compiler | Sets the default compiler to use | gcc, clang |
+| default_language | language | Sets the default language to use | c, cpp |
+| license          | path/to/license/file | Sets the license to use | any |
