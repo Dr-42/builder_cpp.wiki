@@ -65,7 +65,6 @@ Usage: builder_cpp [OPTIONS] [COMMAND]
 | -V | --version                   |Print version |
 
 ### Config
----
 Usage: builder_cpp config <PARAMETER> <VALUE>
 
 | Parameter        | Value | Description | Valid entries |
