@@ -25,8 +25,8 @@ The config has two top level fields - **build** and and an array of **targets**
 ## **targets** Section
 
 This section defines individual build targets. You can have multiple targets with different configurations. It is a toml array.
-|:-:|:-|-|-|-|
 |Field      | Type           | Details                                                                     | Valid entries                    | Optional |
+|:-:|:-|-|-|-|
 |name       |string          |Name of the target                                                           | any (for dll must start with lib | No       |
 |src        |string          |Path to the source code directory for the target                             | any                              | No       |
 |include_dir|string          |Path to the directory containing header files for the target                 | any                              | No       |
