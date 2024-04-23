@@ -67,6 +67,8 @@ Usage: builder_cpp [OPTIONS] [COMMAND]
 ### Config
 Usage: builder_cpp config <PARAMETER> <VALUE>
 
+This set the default compiler, language and license for the init command
+
 | Parameter        | Value | Description | Valid entries |
 |:-:|-|-|-|
 | default_compiler | compiler | Sets the default compiler to use | gcc, clang |
