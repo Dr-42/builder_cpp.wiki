@@ -18,6 +18,8 @@ The config has two top level fields - **build** and and an array of **targets**
 |   Field    | Type   | Details                                                        | Valid entries            | Optional |
 | :--------: | :----- | -------------------------------------------------------------- | ------------------------ | -------- |
 |  compiler  | string | Specifies the compiler to be used                              | gcc, clang, g++, clang++ | No       |
+|  cstandard | string | Specifies the C standard to be used                            | c89, c99, c11, c17,...   | Yes      |
+| cppstandard| string | Specifies the C++ standard to be used                          | c++98, c++03, c++11,...  | Yes      |
 |  packages  | string | github repo of the package in the format "author/repo, branch" | any                      | Yes      |
 | pre_build  | string | Command to run before every build                              | any                      | Yes      |
 | post_build | string | Command to run before every build                              | any                      | Yes      |
